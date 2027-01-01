@@ -12,6 +12,3 @@ Pillow>=10.4.0,<13
 # Required only for the optional Google Drive AI-memory backup/restore.
 google-api-python-client>=2.150.0
 google-auth>=2.35.0
-
-# AES-256-GCM encryption for VETENT JR Google Drive memory backup.
-cryptography>=43,<47
